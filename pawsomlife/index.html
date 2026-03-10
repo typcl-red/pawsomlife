@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pawsome Life 🐾</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=Fredoka+One&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- ANIMATED BUBBLES -->
+  <div class="bubbles-bg" id="bubblesContainer"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-brand" href="#" onclick="go('home');return false;"><span>🐾</span>PawsomLife</a>
+    <ul class="nav-pills">
+      <li><a href="#" onclick="go('home');return false;" id="nav-home" class="active">Home</a></li>
+      <li><a href="#" onclick="go('profiles');return false;" id="nav-profiles">Meet 'Em</a></li>
+      <li><a href="#" onclick="go('gallery');return false;" id="nav-gallery">Gallery</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMob()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mob-menu" id="mobMenu">
+    <a href="#" onclick="go('home');toggleMob();return false;">🏠 Home</a>
+    <a href="#" onclick="go('profiles');toggleMob();return false;">🐶 Meet 'Em</a>
+    <a href="#" onclick="go('gallery');toggleMob();return false;">📸 Gallery</a>
+  </div>
+
+  <!-- ══ HOME ══ -->
+  <section id="home" class="active">
+    <div class="hero">
+      <div class="hero-badge">🌟 Life is better with pets</div>
+      <h1 class="hero-title">
+        <span class="t-coral">Wags,</span><br/>
+        <span class="t-sky">Fins</span> &amp;<br/>
+        <span class="t-mint">Good Vibes!</span>
+      </h1>
+      <p class="hero-subtitle">Follow our fluffy &amp; scaly family — daily moments, silly faces, and underwater adventures. 🐶🐠</p>
+
+      <div class="hero-pets-row">
+        <div class="hero-pet-bubble" style="background:#FFD93D" onclick="go('profiles')">🐕</div>
+        <div class="hero-pet-bubble" style="background:#74C7EC" onclick="go('profiles')">🐠</div>
+        <div class="hero-pet-bubble" style="background:#FF6B6B" onclick="go('profiles')">🐡</div>
+        <div class="hero-pet-bubble" style="background:#6BCB77" onclick="go('profiles')">🐾</div>
+      </div>
+
+      <div class="hero-btn-row">
+        <a href="#" class="btn btn-yellow" onclick="go('profiles');return false;">Meet Our Pets 🐶</a>
+        <a href="#" class="btn btn-sky" onclick="go('gallery');return false;">See the Gallery 📸</a>
+      </div>
+    </div>
+
+    <!-- Sticker Strip -->
+    <div class="sticker-strip">
+      <div class="sticker-track">
+        <span class="sticker-item">🐾 Wag wag wag</span>
+        <span class="sticker-item">🐠 Bubble bubble</span>
+        <span class="sticker-item">💛 Puppy love</span>
+        <span class="sticker-item">🌊 Tank life</span>
+        <span class="sticker-item">🎾 Fetch!</span>
+        <span class="sticker-item">🐡 Blub blub</span>
+        <span class="sticker-item">🐕 Good boys</span>
+        <span class="sticker-item">✨ Fin-tastic</span>
+        <!-- duplicate for seamless loop -->
+        <span class="sticker-item">🐾 Wag wag wag</span>
+        <span class="sticker-item">🐠 Bubble bubble</span>
+        <span class="sticker-item">💛 Puppy love</span>
+        <span class="sticker-item">🌊 Tank life</span>
+        <span class="sticker-item">🎾 Fetch!</span>
+        <span class="sticker-item">🐡 Blub blub</span>
+        <span class="sticker-item">🐕 Good boys</span>
+        <span class="sticker-item">✨ Fin-tastic</span>
+      </div>
+    </div>
+
+    <!-- Quick Stats -->
+    <div class="section-wrap" style="padding-top:3rem;padding-bottom:3rem;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.5rem;text-align:center;">
+        <div style="background:white;border-radius:20px;padding:1.8rem 1rem;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);">
+          <div style="font-family:'Fredoka One',cursive;font-size:2.5rem;color:var(--coral);">4</div>
+          <div style="font-size:0.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);">Pets in family</div>
+        </div>
+        <div style="background:white;border-radius:20px;padding:1.8rem 1rem;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);">
+          <div style="font-family:'Fredoka One',cursive;font-size:2.5rem;color:var(--sky);">🐕 🐠</div>
+          <div style="font-size:0.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);">Dogs &amp; Fish</div>
+        </div>
+        <div style="background:white;border-radius:20px;padding:1.8rem 1rem;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);">
+          <div style="font-family:'Fredoka One',cursive;font-size:2.5rem;color:var(--mint);">∞</div>
+          <div style="font-size:0.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);">Love &amp; chaos</div>
+        </div>
+        <div style="background:white;border-radius:20px;padding:1.8rem 1rem;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);">
+          <div style="font-family:'Fredoka One',cursive;font-size:2.5rem;color:var(--lavender);">100%</div>
+          <div style="font-size:0.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);">Wholesome</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PROFILES ══ -->
+  <section id="profiles">
+    <div class="section-wrap">
+      <div class="section-top">
+        <div class="pill-label">The Squad 🐾</div>
+        <h2 class="section-title">Meet the <span class="accent">Fam!</span></h2>
+        <p class="section-sub">Click any card to learn more 👇</p>
+      </div>
+      <div class="profiles-toggle">
+        <button class="toggle-btn active" onclick="filterProfiles('all',this)">All 🐾</button>
+        <button class="toggle-btn" onclick="filterProfiles('dog',this)">Dogs 🐕</button>
+        <button class="toggle-btn" onclick="filterProfiles('fish',this)">Fish 🐠</button>
+      </div>
+      <div class="profiles-grid" id="profilesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ══ GALLERY ══ -->
+  <section id="gallery">
+    <div class="section-wrap">
+      <div class="section-top">
+        <div class="pill-label">Photo Dump 📸</div>
+        <h2 class="section-title">Our <span class="accent">Moments!</span></h2>
+        <p class="section-sub">Click to view · hover for captions</p>
+      </div>
+      <div class="gallery-filters">
+        <button class="gal-filter active" onclick="filterGallery('all',this)">All 🐾</button>
+        <button class="gal-filter" onclick="filterGallery('dog',this)">Dogs 🐕</button>
+        <button class="gal-filter" onclick="filterGallery('fish',this)">Fish 🐠</button>
+        <button class="gal-filter" onclick="filterGallery('cute',this)">Extra cute 💛</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- PET PROFILE MODAL -->
+  <div class="pet-modal-backdrop" id="petModal">
+    <div class="pet-modal">
+      <div class="pm-top" id="pmTop"></div>
+      <div class="pm-body">
+        <div class="pm-name" id="pmName"></div>
+        <div class="pm-breed" id="pmBreed"></div>
+        <p class="pm-bio" id="pmBio"></p>
+        <div class="pm-facts" id="pmFacts"></div>
+        <div class="pm-loves">
+          <h4>Loves ❤️</h4>
+          <div class="pm-loves-list" id="pmLoves"></div>
+        </div>
+        <button class="pm-close" onclick="closePetModal()">Close 👋</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <div class="lb-card">
+      <div class="lb-photo" id="lbPhoto"></div>
+      <div class="lb-body">
+        <div class="lb-pet" id="lbPet"></div>
+        <p class="lb-caption" id="lbCaption"></p>
+        <div class="lb-meta" id="lbMeta"></div>
+        <button class="lb-close" onclick="closeLightbox()">Close 🙌</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
